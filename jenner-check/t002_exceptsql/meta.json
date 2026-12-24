@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_exceptsql",
+  "source_file": "Códigos/EXCEPTSQL.sas",
+  "source_blob_sha": "d92587369b3b5656aa47c079bf7e1c601ac28662",
+  "source_commit": "a9bc2bfd8b8b85c3b3f699411841ebe2fc47824c",
+  "notes": "PROC SQL EXCEPT between two inline datasets; script unmodified."
+}

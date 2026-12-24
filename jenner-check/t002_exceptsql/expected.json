@@ -1,0 +1,17 @@
+{
+  "_captured_at": "2026-12-24T15:51:55.115675Z",
+  "_captured_run_id": "r_55abef5b8b8a405b829bd70194ad3100",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.STAFF2 has 4 observations and 3 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

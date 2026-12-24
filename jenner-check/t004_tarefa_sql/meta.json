@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_tarefa_sql",
+  "source_file": "Códigos/Tarefa SQL.sas",
+  "source_blob_sha": "c0fc4498894c2d14cc6e12792d3872c70c1cd226",
+  "source_commit": "a9bc2bfd8b8b85c3b3f699411841ebe2fc47824c",
+  "notes": "CASE, ALTER TABLE and UPDATE in PROC SQL over inline state data; script unmodified."
+}

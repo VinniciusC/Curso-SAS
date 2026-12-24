@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_macro",
+  "source_file": "Códigos/Macro.sas",
+  "source_blob_sha": "62b8a26c691e78ea82217551a6e7d0822ba63a3b",
+  "source_commit": "a9bc2bfd8b8b85c3b3f699411841ebe2fc47824c",
+  "notes": "Macro variable, %somestats and %newstats macros over inline data; script unmodified."
+}

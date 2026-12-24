@@ -1,0 +1,40 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          data statesstats;
+4            length state $ 25 ;
+5            input State Zone$ Unemp Wage Crime Income;
+6          cards;
+59         ;
+60         run;
+
+NOTE: The data set WORK.STATESSTATS has 52 observations and 6 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+61
+62
+63         proc sql;
+64         select distinct *, count(*) as Count
+65         from statesstats
+66         group by State
+67         having count(State)>1;
+NOTE: The query requires remerging summary statistics back with the original data.
+68         run;
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.02 seconds
+      
+
+69
+70         proc sql;
+71         select mean(Wage),min(Wage),max(Wage)
+72         from statesstats;
+73         run;
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

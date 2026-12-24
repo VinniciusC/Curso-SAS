@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_format",
+  "source_file": "Códigos/format.sas",
+  "source_blob_sha": "f5b43d4e453c3ade45896c33150378d748d87aca",
+  "source_commit": "a9bc2bfd8b8b85c3b3f699411841ebe2fc47824c",
+  "notes": "PROC FORMAT character format applied with put(); script unmodified."
+}

@@ -1,0 +1,14 @@
+                                                   The Jenner System             15:51 Thursday, December 24, 2026     1
+
+state                      Zone         Unemp      Wage     Crime    Income     Count
+-------------------------------------------------------------------------------------
+Montana                    N              5.1      12.5       178     27631         2
+Nebraska                   N              2.9     10.94       339     31794         2
+Oklahoma                   S              5.8     11.41       635     26991         2
+Wisconsin                  N              4.7     12.41       264     35388         2
+
+                                                   The Jenner System             15:51 Thursday, December 24, 2026     2
+
+
+----------------------------
+11.84673      9.19     16.13

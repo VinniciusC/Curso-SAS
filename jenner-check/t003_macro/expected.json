@@ -1,0 +1,17 @@
+{
+  "_captured_at": "2026-12-24T15:51:57.478561Z",
+  "_captured_run_id": "r_bda239279a594c869767b11eb064de54",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.HOUSEPRICE has 3 observations and 3 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

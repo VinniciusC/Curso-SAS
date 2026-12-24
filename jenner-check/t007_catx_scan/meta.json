@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_catx_scan",
+  "source_file": "Códigos/catx e scan.sas",
+  "source_blob_sha": "446ba2c9f27fd4408f31edcc91f64b4fa11de25c",
+  "source_commit": "a9bc2bfd8b8b85c3b3f699411841ebe2fc47824c",
+  "notes": "PROPCASE, CATX and SCAN on literals; script unmodified."
+}

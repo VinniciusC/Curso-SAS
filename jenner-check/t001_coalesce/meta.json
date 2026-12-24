@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_coalesce",
+  "source_file": "Códigos/COALESCE.sas",
+  "source_blob_sha": "224f074f184a5ef5e270a41c594e7912d029a2a4",
+  "source_commit": "a9bc2bfd8b8b85c3b3f699411841ebe2fc47824c",
+  "notes": "COALESCE(home,cell) on inline datalines; script unmodified."
+}

@@ -1,0 +1,41 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          data disease;
+4          input diagcode$;
+5          datalines;
+11         ;
+12         run;
+
+NOTE: The data set WORK.DISEASE has 5 observations and 1 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+13
+14         proc format;
+15         value $codetwo
+16         '001' = 'malaria'
+17         '290' = 'covid'
+18         '800' = 'leg injury';
+19         run;
+NOTE: Format $CODETWO has been output.
+NOTE: PROCEDURE FORMAT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+20
+21         data diseasereal;
+22         set disease;
+23         diagdesc=put(diagcode,$codetwo.);
+24         run;
+
+NOTE: There were 5 observations read from the data set WORK.DISEASE.
+NOTE: The data set WORK.DISEASEREAL has 5 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
