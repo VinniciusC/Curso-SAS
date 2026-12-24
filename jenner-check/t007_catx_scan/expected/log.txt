@@ -1,0 +1,28 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          data bringittoghether;
+4          separator = ',';
+5          first = '   Larry';
+6          last = 'Larryson     ';
+7          result = catx(separator,PROPCASE(first),PROPCASE(last)); /*Junta usando um delimitador e tira espacos em branco*/
+8          SCANN = scan(result,2); /*mostra a palavra na posicao definida pelo segundo arg. OBS TEM Q SER JUNTADA ANTES*/
+9          drop separator;
+10         run;
+
+NOTE: The data set WORK.BRINGITTOGHETHER has 1 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+11
+12         proc print data=bringittoghether;
+13         run;
+
+NOTE: There were 1 observations read from the data set WORK.BRINGITTOGHETHER.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

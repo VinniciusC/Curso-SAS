@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-24T15:52:01.146675Z",
+  "_captured_run_id": "r_c5f1623b663e4631be8c8fca6e09446d",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Format $CODETWO has been output.",
+    "NOTE: The data set WORK.DISEASE has 5 observations and 1 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

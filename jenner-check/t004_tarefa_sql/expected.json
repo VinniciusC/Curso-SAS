@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-24T15:51:58.514527Z",
+  "_captured_run_id": "r_d90f0567e12a4a178c2a70d149c1c0ef",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.STATESSTATS has 48 observations and 6 variables.",
+    "NOTE: Table WORK.FINALSTATS created, with 48 rows and 7 columns."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

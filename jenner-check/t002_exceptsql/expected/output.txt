@@ -1,0 +1,6 @@
+                                                   The Jenner System             15:51 Thursday, December 24, 2026     1
+
+empid     fname       salary
+----------------------------
+125       sadsd         9000
+126       dasdas        6000

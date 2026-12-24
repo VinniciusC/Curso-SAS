@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_tarefa4_sql",
+  "source_file": "Códigos/Tarefa 4 SQL.sas",
+  "source_blob_sha": "d5a4be00dd98d959def3d1e907560cab349877f3",
+  "source_commit": "a9bc2bfd8b8b85c3b3f699411841ebe2fc47824c",
+  "notes": "Duplicate-row detection with GROUP BY/HAVING and summary stats in PROC SQL; script unmodified."
+}

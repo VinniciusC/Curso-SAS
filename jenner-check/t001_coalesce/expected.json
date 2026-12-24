@@ -1,0 +1,17 @@
+{
+  "_captured_at": "2026-12-24T15:51:54.016588Z",
+  "_captured_run_id": "r_c8dbef09dcc241d8a870ceb6cfc23ad9",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.COALESCE has 2 observations and 3 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

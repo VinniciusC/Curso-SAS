@@ -1,0 +1,55 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          data statesstats;
+4            length state $ 25 ;
+5            input State Zone$ Unemp Wage Crime Income;
+6          cards;
+55         ;
+56         run;
+
+NOTE: The data set WORK.STATESSTATS has 48 observations and 6 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+57
+58         proc sql;
+59         create table finalstats as
+60         select *,
+61         Case
+62         when Unemp>=8 then 8
+63         when Unemp<8 and Unemp >=5 then 6
+64         else 4
+65         end as UnemploymentR
+66         from statesstats;
+NOTE: Table WORK.FINALSTATS created, with 48 rows and 7 columns.
+67         run;
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.02 seconds
+      
+
+68
+69         proc sql;
+70         alter table finalstats
+71         add OverallCrimeRisk num label = 'OverallCrimeRisk' format=best8.;
+NOTE: Table finalstats altered.
+72
+73         proc sql;
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+74         update finalstats
+75         set OverallCrimeRisk=UnemploymentR * crime/100;
+NOTE: 48 row(s) updated in finalstats.
+76
+77         select * from finalstats;
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
